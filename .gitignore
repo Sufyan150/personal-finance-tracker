@@ -1,7 +1,25 @@
+# .env
+# .env.local
+# backend/.venv/
+# backend/__pycache__/
+# frontend/node_modules/
+# frontend/.next/
+# .DS_Store
+
+
+# Secrets - kabhi GitHub pe mat daalo!
 .env
 .env.local
+
+# Python
 backend/.venv/
 backend/__pycache__/
+backend/*.pyc
+
+# Node.js
 frontend/node_modules/
 frontend/.next/
+
+# OS files
 .DS_Store
+Thumbs.db
